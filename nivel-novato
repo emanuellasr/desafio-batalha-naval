@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+#define tam 10   
+
+int main() {
+    int tabuleiro[tam][tam] = {0};  
+
+   
+    // Navio I
+    int x1 = 2, y1 = 4; //coordenada inicial
+    int tamanho1 = 3; //tamanho 
+
+    // Navio II 
+    int x2 = 6, y2 = 1; //coordenada inicial
+    int tamanho2 = 4; //tamanho 
+
+    // Posicionamento do primeiro 
+    printf("Navio I (Vertical):\n");
+    for (int i = 0; i < tamanho1; i++) {
+        tabuleiro[x1 + i][y1] = 1; 
+        printf("(%d, %d)\n", x1 + i, y1);
+    }
+
+    //  Posicionamento do segundo
+    printf("Navio II (Horizontal):\n");
+    for (int j = 0; j < tamanho2; j++) {
+        tabuleiro[x2][y2 + j] = 2;  
+        printf("(%d, %d)\n", x2, y2 + j);
+    }
+
+    return 0;
+}
